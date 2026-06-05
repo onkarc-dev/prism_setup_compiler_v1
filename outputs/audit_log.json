@@ -1,0 +1,179 @@
+[
+    {
+        "timestamp": "2024-01-21 00:00:00",
+        "event": "BREAKOUT_DETECTED",
+        "breakout_level": 101.65,
+        "retest_zone_low": 101.45,
+        "retest_zone_high": 101.85,
+        "entry_expiry_index": 25,
+        "reason_codes": [
+            "CLOSE_ABOVE_PREVIOUS_20_BAR_HIGH"
+        ]
+    },
+    {
+        "timestamp": "2024-01-22 00:00:00",
+        "event": "ENTRY_ACCEPTED",
+        "trade_id": 1,
+        "entry_type": "RETEST_ACCEPTANCE",
+        "entry_price": 102.55,
+        "reason_codes": [
+            "ALL_CONDITIONS_MET"
+        ]
+    },
+    {
+        "timestamp": "2024-01-23 00:00:00",
+        "event": "TRADE_CLOSED",
+        "trade_id": 1,
+        "exit_reason": "STOP_HIT",
+        "r_multiple": -1.0,
+        "reason_codes": [
+            "STOP_HIT"
+        ]
+    },
+    {
+        "timestamp": "2024-01-23 00:00:00",
+        "event": "RE_ENTRY_ARMED",
+        "breakout_level": 101.65,
+        "reentry_count": 1,
+        "reason_codes": [
+            "PREVIOUS_TRADE_STOPPED_OR_EXPIRED"
+        ]
+    },
+    {
+        "timestamp": "2024-01-24 00:00:00",
+        "event": "ENTRY_ACCEPTED",
+        "trade_id": 2,
+        "entry_type": "RE_ENTRY",
+        "entry_price": 102.65,
+        "reason_codes": [
+            "ALL_CONDITIONS_MET"
+        ]
+    },
+    {
+        "timestamp": "2024-01-25 00:00:00",
+        "event": "TRADE_CLOSED",
+        "trade_id": 2,
+        "exit_reason": "TARGET1_HIT",
+        "r_multiple": 1.5,
+        "reason_codes": [
+            "TARGET1_HIT"
+        ]
+    },
+    {
+        "timestamp": "2024-01-25 00:00:00",
+        "event": "BREAKOUT_DETECTED",
+        "breakout_level": 103.5,
+        "retest_zone_low": 103.3,
+        "retest_zone_high": 103.7,
+        "entry_expiry_index": 29,
+        "reason_codes": [
+            "CLOSE_ABOVE_PREVIOUS_20_BAR_HIGH"
+        ]
+    },
+    {
+        "timestamp": "2024-01-26 00:00:00",
+        "event": "ENTRY_REJECTED",
+        "breakout_level": 103.5,
+        "volume_ratio": 0.8547,
+        "setup_score": 7.86,
+        "reason_codes": [
+            "CLOSE_NOT_ABOVE_VWAP",
+            "CLOSE_POSITION_TOO_LOW",
+            "VOLUME_RATIO_BELOW_MINIMUM"
+        ]
+    },
+    {
+        "timestamp": "2024-01-27 00:00:00",
+        "event": "ENTRY_REJECTED",
+        "breakout_level": 103.5,
+        "volume_ratio": 0.8571,
+        "setup_score": 7.86,
+        "reason_codes": [
+            "CLOSE_NOT_ABOVE_VWAP",
+            "CLOSE_POSITION_TOO_LOW",
+            "VOLUME_RATIO_BELOW_MINIMUM"
+        ]
+    },
+    {
+        "timestamp": "2024-01-28 00:00:00",
+        "event": "ENTRY_REJECTED",
+        "breakout_level": 103.5,
+        "volume_ratio": 0.8596,
+        "setup_score": 7.86,
+        "reason_codes": [
+            "CLOSE_NOT_ABOVE_VWAP",
+            "CLOSE_POSITION_TOO_LOW",
+            "VOLUME_RATIO_BELOW_MINIMUM"
+        ]
+    },
+    {
+        "timestamp": "2024-01-29 00:00:00",
+        "event": "ENTRY_REJECTED",
+        "breakout_level": 103.5,
+        "volume_ratio": 0.8621,
+        "setup_score": 7.86,
+        "reason_codes": [
+            "CLOSE_NOT_ABOVE_VWAP",
+            "CLOSE_POSITION_TOO_LOW",
+            "VOLUME_RATIO_BELOW_MINIMUM"
+        ]
+    },
+    {
+        "timestamp": "2024-01-30 00:00:00",
+        "event": "ENTRY_REJECTED",
+        "breakout_level": 103.5,
+        "volume_ratio": 0.8646,
+        "setup_score": 7.86,
+        "reason_codes": [
+            "CLOSE_NOT_ABOVE_VWAP",
+            "CLOSE_POSITION_TOO_LOW",
+            "VOLUME_RATIO_BELOW_MINIMUM"
+        ]
+    },
+    {
+        "timestamp": "2024-01-31 00:00:00",
+        "event": "ENTRY_TTL_EXPIRED",
+        "breakout_level": 103.5,
+        "reason_codes": [
+            "ENTRY_NOT_ACCEPTED_WITHIN_TTL"
+        ]
+    },
+    {
+        "timestamp": "2024-02-07 00:00:00",
+        "event": "BREAKOUT_DETECTED",
+        "breakout_level": 110.0,
+        "retest_zone_low": 109.8,
+        "retest_zone_high": 110.2,
+        "entry_expiry_index": 42,
+        "reason_codes": [
+            "CLOSE_ABOVE_PREVIOUS_20_BAR_HIGH"
+        ]
+    },
+    {
+        "timestamp": "2024-02-08 00:00:00",
+        "event": "SETUP_INVALIDATED",
+        "breakout_level": 110.0,
+        "reason_codes": [
+            "CLOSE_BELOW_BREAKOUT"
+        ]
+    },
+    {
+        "timestamp": "2024-02-15 00:00:00",
+        "event": "BREAKOUT_DETECTED",
+        "breakout_level": 113.0,
+        "retest_zone_low": 112.8,
+        "retest_zone_high": 113.2,
+        "entry_expiry_index": 50,
+        "reason_codes": [
+            "CLOSE_ABOVE_PREVIOUS_20_BAR_HIGH"
+        ]
+    },
+    {
+        "timestamp": "2024-02-21 00:00:00",
+        "event": "ENTRY_TTL_EXPIRED",
+        "breakout_level": 113.0,
+        "reason_codes": [
+            "ENTRY_NOT_ACCEPTED_WITHIN_TTL"
+        ]
+    }
+]

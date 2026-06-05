@@ -1,0 +1,3 @@
+trade_id,timestamp,entry_type,breakout_level,retest_zone_low,retest_zone_high,retest_midpoint,entry_price,stop_loss,target1,target2,setup_score,reason_codes
+1,2024-01-22 00:00:00,RETEST_ACCEPTANCE,101.65,101.45,101.85,101.65,102.55,100.15,106.15,108.55,7.86,ALL_CONDITIONS_MET
+2,2024-01-24 00:00:00,RE_ENTRY,101.65,101.45,101.85,101.65,102.65,100.25,106.25,108.65,7.86,ALL_CONDITIONS_MET

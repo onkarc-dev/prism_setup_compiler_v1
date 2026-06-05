@@ -1,0 +1,45 @@
+{
+    "setup_validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "checks": {
+            "required_fields": "passed",
+            "weight_total": 100,
+            "setup_type": "Directional",
+            "direction": "Long",
+            "entry_type": "retest",
+            "atr_multiplier_present": true,
+            "ttl_present": true,
+            "target_values": [
+                1.5,
+                2.5
+            ]
+        }
+    },
+    "market_data_validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "rows": 70,
+        "columns": [
+            "timestamp",
+            "open",
+            "high",
+            "low",
+            "close",
+            "volume",
+            "vwap",
+            "atr_14",
+            "spread_pct",
+            "liquidity_score",
+            "oi",
+            "mse_state",
+            "regime",
+            "ipse_alignment",
+            "microstructure_state",
+            "mps_state"
+        ]
+    },
+    "valid": true
+}
